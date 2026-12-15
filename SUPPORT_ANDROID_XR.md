@@ -1,20 +1,26 @@
-# SpotVision Support — Android XR
+# SpotVision Support — Android
 
-SpotVision is a spot-the-difference picture puzzle game for Android XR devices, published by Meshy on Google Play.
+SpotVision is a spot-the-difference picture puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-- **The goal:** two illustrated pictures are shown side by side. They look the same, but five to nine things have changed. Find every difference.
-SpotVision opens as a window in your space. Point at a difference with your hand (or look at it, or use a controller) and pinch.
+On a phone or tablet, SpotVision fills the screen and turns with the device: in portrait the two pictures are one above the other, in landscape side by side. Tap the differences. Swipe in from the edge of the screen only to show the system bars.
 
-- **Mark a difference:** pinch it on either picture. A coloured circle appears on both pictures.
-- **Misses count:** pinching where there is no difference is a miss. Each level allows only a few (3 to 6, more on levels with more differences); when they run out the level ends and you can try again. Pinching a difference you already found is not a miss.
+On a headset, SpotVision opens as a window in your space. Point at a difference with your hand (or look at it, or use a controller) and pinch.
+
+- **The goal:** two illustrated pictures are shown together. They look the same, but five to nine things have changed. Find every difference.
+- **Mark a difference:** tap it (on a headset, pinch it) on either picture. A coloured circle appears on both pictures.
+- **Misses count:** tapping or pinching where there is no difference is a miss. Each level allows only a few (3 to 6, more on levels with more differences); when they run out the level ends and you can try again. Marking a difference you already found again is not a miss.
 - **Stars:** find everything without a miss for three stars; two stars if you used less than 40 % of the misses allowed; otherwise one. Stars give 10, 7 or 5 points, and replaying a level never lowers its best rating.
 - **No timer:** take as long as you like.
 - **Stuck?** The lightbulb reveals every difference you haven't found yet. The first time on a level it uses one solution credit; revealing it again is free. A revealed level earns no stars: it starts over after a moment, for you to solve.
 - A short guided tutorial runs the first time you open the game; **How to Play → Replay Tutorial** runs it again.
-- **Back** closes a window, then leaves the level.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Levels
 
@@ -36,7 +42,7 @@ SpotVision opens as a window in your space. Point at a difference with your hand
 
 ## Privacy
 
-See the [SpotVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [SpotVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
