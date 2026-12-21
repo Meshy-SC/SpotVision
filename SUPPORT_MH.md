@@ -1,5 +1,7 @@
 # SpotVision Support — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/SpotVision/meta-quest/support/
+
 SpotVision is a spot-the-difference picture puzzle game for Meta Quest, published by Meshy.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -22,8 +24,8 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 ## Purchases
 
 - If a purchase was interrupted, SpotVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**.
-- Solution credits that you have already used are not restored.
-- Purchases and progress in SpotVision for Apple devices stay there. Nothing transfers between Apple devices and Meta Quest.
+- Restore Purchases brings back the Iron world. It does not bring back solution credits: they are part of your saved game on the headset (and in Meta's cloud backup if it is on).
+- Purchases and progress in SpotVision on other platforms (Apple devices, Google Play) stay there. Nothing transfers between platforms.
 - For a refund, follow Meta's refund policy in the Meta Horizon Store.
 
 ## Your progress
@@ -33,4 +35,4 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Privacy
 
-See the [SpotVision privacy policy for Meta Quest](PRIVACY_POLICY_MH.md).
+See the [SpotVision privacy policy for Meta Quest](https://meshy-sc.github.io/SpotVision/meta-quest/privacy/).

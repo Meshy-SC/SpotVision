@@ -1,8 +1,10 @@
 # SpotVision Privacy Policy — Android
 
+> This page has moved: https://meshy-sc.github.io/SpotVision/android-xr/privacy/
+
 - **App:** SpotVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -55,8 +57,8 @@ On a headset, SpotVision is a window in your space. Android XR turns where you l
 
 SpotVision has one leaderboard, **Total Score**: your score over all levels. Your score is the one the game shows: 10 points for a level completed with three stars, 7 with two and 5 with one.
 
-- **Signing in:** the leaderboard use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboard (the trophy button in the level browser). You can play without signing in: your scores then stay on your device.
-- **What is sent:** while you are signed in, when you complete a level and when the app starts, the app sends your total score to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score under your Play Games player ID.
+- **Signing in:** the leaderboard uses your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboard (the trophy button in the level browser). You can play without signing in: your scores then stay on your device.
+- **What is sent:** while you are signed in, when you complete a level, when the app starts, and right after you sign in from the trophy button, the app sends your total score to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score under your Play Games player ID.
 - **What other players see:** your scores with your Play Games profile name and picture, on SpotVision's leaderboard in Google's Play Games screens, according to your Play Games profile's visibility settings.
 - **On your device:** the app does not save the leaderboard or other players' names.
 

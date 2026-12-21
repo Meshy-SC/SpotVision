@@ -1,5 +1,7 @@
 # SpotVision Support — Android
 
+> This page has moved: https://meshy-sc.github.io/SpotVision/android-xr/support/
+
 SpotVision is a spot-the-difference picture puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -31,7 +33,7 @@ On a headset, SpotVision opens as a window in your space. Point at a difference 
 
 - Purchases go through Google Play, with your Google account.
 - If a purchase was interrupted, SpotVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**, signed in to the Google account that made the purchase.
-- The Iron world comes back on any device signed in to that account. Solution credits are part of your saved game: credits you have already used are not restored.
+- The Iron world comes back on any device signed in to that account. Solution credits are part of your saved game: Restore Purchases does not bring them back. They return only with your saved game, from Android backup.
 - Purchases and progress in SpotVision on other platforms stay there. Nothing transfers between platforms.
 - For a refund, see Google Play's refund policy: [support.google.com/googleplay/answer/2479637](https://support.google.com/googleplay/answer/2479637).
 
@@ -42,7 +44,7 @@ On a headset, SpotVision opens as a window in your space. Point at a difference 
 
 ## Privacy
 
-See the [SpotVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
+See the [SpotVision privacy policy for Android](https://meshy-sc.github.io/SpotVision/android-xr/privacy/).
 
 ---
 

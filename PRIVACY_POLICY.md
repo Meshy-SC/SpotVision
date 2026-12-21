@@ -1,6 +1,8 @@
 # Privacy Policy for SpotVision
 
-**Last Updated:** December 18, 2026
+> This page has moved: https://meshy-sc.github.io/SpotVision/privacy/
+
+**Last Updated:** December 21, 2026
 
 ## Overview
 
@@ -22,7 +24,7 @@ All your data remains entirely under your control:
 1. **Locally** on your device
 2. **In your private iCloud account** (if iCloud is enabled)
 
-Game progress — including level completions, star ratings, and settings — is stored using Apple's on-device storage (UserDefaults and SwiftData). If iCloud is enabled, this data syncs privately through your own iCloud account.
+Game progress — level completions, star ratings, solution credits, the levels you revealed with them, and world unlocks — is stored on your device with SwiftData and, if iCloud is enabled, syncs privately through your own iCloud account. Your settings (sound, music, appearance) and whether you finished the tutorial are stored only on each device (UserDefaults) and do not sync.
 
 We have **zero access** to your data. Apple's iCloud infrastructure ensures your data remains private and encrypted.
 
@@ -32,7 +34,7 @@ SpotVision has one Game Center leaderboard, "Total Score". When you are signed i
 
 ## In-App Purchases
 
-SpotVision offers optional in-app purchases (Solution Credits) through Apple's StoreKit. All payment processing is handled entirely by Apple. We do not receive, store, or have access to any payment information. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
+SpotVision offers optional in-app purchases through Apple's StoreKit: the Iron World (a one-time purchase that unlocks levels 11 to 62) and Solution Credits. All payment processing is handled entirely by Apple. We do not receive, store, or have access to any payment information. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
 
 ## Third-Party Services
 
@@ -51,14 +53,14 @@ We do **not**:
 
 ## Children's Privacy
 
-SpotVision does not collect personal information from anyone, including children under 13. It is suitable for all ages and complies with COPPA and similar regulations worldwide.
+SpotVision does not collect personal information from anyone, including children under 13. It is rated 4+ on the App Store.
 
 ## Your Rights
 
 Since we do not collect any personal data, there is no personal information to access, correct, or delete. You can:
-- **Delete your data** by removing the app (local data) and disabling iCloud sync
+- **Delete your data** by removing the app (data on the device) and deleting SpotVision's data from iCloud (Settings › [your name] › iCloud › Manage Storage).
 - **Disable sync** by turning off iCloud for the app in Settings
-- **Remove your leaderboard score** through Apple (Settings › Game Center), or by signing out of Game Center
+- **Stop sending your score** by signing out of Game Center (Settings › Game Center). Scores already sent are held by Apple; you can manage or delete your Game Center data at privacy.apple.com.
 
 ## Changes to This Policy
 
